@@ -12,6 +12,9 @@ jobs:
           mkdir -p Payload/Livraisons.app
           xcrun -sdk iphoneos swiftc -parse-as-library -O -target arm64-apple-ios15.0 App.swift -o Payload/Livraisons.app/Livraisons
           cp Info.plist Payload/Livraisons.app/
+          curl -sL -o icon.png https://boujara.online/apkaalix/img/icon.png
+          sips -z 120 120 icon.png --out Payload/Livraisons.app/AppIcon60x60@2x.png
+          sips -z 180 180 icon.png --out Payload/Livraisons.app/AppIcon60x60@3x.png
           zip -qr Livraisons.ipa Payload
       - uses: actions/upload-artifact@v4
         with:
