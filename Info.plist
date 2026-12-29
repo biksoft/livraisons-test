@@ -3,8 +3,8 @@
 <plist version="1.0"><dict>
 <key>CFBundleExecutable</key><string>Livraisons</string>
 <key>CFBundleIdentifier</key><string>online.boujara.livraisons.test</string>
-<key>CFBundleName</key><string>Livraisons</string>
-<key>CFBundleDisplayName</key><string>Livraisons Test</string>
+<key>CFBundleName</key><string>Kaalix</string>
+<key>CFBundleDisplayName</key><string>Kaalix</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleShortVersionString</key><string>1.0</string>
 <key>CFBundleVersion</key><string>1</string>
@@ -13,4 +13,6 @@
 <key>UIDeviceFamily</key><array><integer>1</integer></array>
 <key>UILaunchScreen</key><dict/>
 <key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+<key>CFBundleIcons</key>
+<dict><key>CFBundlePrimaryIcon</key><dict><key>CFBundleIconFiles</key><array><string>AppIcon60x60</string></array></dict></dict>
 </dict></plist>
