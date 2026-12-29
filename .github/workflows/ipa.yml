@@ -1,0 +1,17 @@
+name: build-ipa
+on: [push, workflow_dispatch]
+jobs:
+  ipa:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build unsigned IPA
+        run: |
+          mkdir -p Payload/Livraisons.app
+          xcrun -sdk iphoneos swiftc -parse-as-library -O -target arm64-apple-ios15.0 App.swift -o Payload/Livraisons.app/Livraisons
+          cp Info.plist Payload/Livraisons.app/
+          zip -qr Livraisons.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Livraisons-ipa
+          path: Livraisons.ipa
